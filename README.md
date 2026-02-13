@@ -21,4 +21,4 @@ This dataset is released under the (https://creativecommons.org/licenses/by-nc/4
 ## Citation
 If you use this dataset in your research, please cite the following work:
 
-Iaquinta, T. (2025). Generative Artificial Intelligence in Education. PhD Thesis, University of Siena.
+Iaquinta, T. (2026). Generative Artificial Intelligence in Education. PhD Thesis, University of Siena.
